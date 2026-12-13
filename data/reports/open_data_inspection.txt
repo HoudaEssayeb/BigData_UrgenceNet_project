@@ -1,0 +1,175 @@
+==========================================================================================
+FILE: liste-des-hopitaux-2025.xlsx
+==========================================================================================
+Sheets: ['Hopitaux_2025']
+
+--- SHEET: Hopitaux_2025 ---
+Rows: 185
+Columns: 5
+
+FIRST 15 ROWS (raw, without header interpretation):
+                   Région Province/Délégation              Commune   Etablissement hospitalier Catégorie
+Tanger-Tetouan-Al Hoceima          Al Hoceima      Imzouren (Mun.)                    Imzouren       HPr
+Tanger-Tetouan-Al Hoceima          Al Hoceima    Al Hoceima (Mun.)                   Mohamed V        HP
+Tanger-Tetouan-Al Hoceima          Al Hoceima    Al Hoceima (Mun.) C. d'oncologie d'Al Hoceima       CRO
+Tanger-Tetouan-Al Hoceima          Al Hoceima   Ait Youssef Ou Ali                 Mohammed VI        HP
+Tanger-Tetouan-Al Hoceima          Al Hoceima      Targuist (Mun.)                    Targuist       HPr
+Tanger-Tetouan-Al Hoceima         Chefchaouen   Chefchaouen (Mun.)                   Mohamed V        HP
+Tanger-Tetouan-Al Hoceima             Larache Ksar El Kebir (Mun.)               Ksar El Kebir       HPr
+Tanger-Tetouan-Al Hoceima             Larache       Larache (Mun.)                Lalla Meriem        HP
+Tanger-Tetouan-Al Hoceima            Ouezzane      Ouezzane (Mun.)         Abou Kacem Zahraoui        HP
+Tanger-Tetouan-Al Hoceima      Tanger Assilah       Assilah (Mun.)                     Assilah       HPr
+Tanger-Tetouan-Al Hoceima      Tanger Assilah  Al Madina (Arrond.)                   Mohamed V        HR
+Tanger-Tetouan-Al Hoceima      Tanger Assilah  Al Madina (Arrond.)                  Al Kortobi        HR
+Tanger-Tetouan-Al Hoceima      Tanger Assilah  Al Madina (Arrond.)                Duc De Tovar        HR
+Tanger-Tetouan-Al Hoceima      Tanger Assilah  Al Madina (Arrond.)          Centre d'oncologie       HIR
+
+COLUMNS IF FIRST ROW IS HEADER:
+['Région', 'Province/Délégation', 'Commune', 'Etablissement hospitalier', 'Catégorie']
+
+NON-EMPTY VALUES PER COLUMN:
+{'Région': 184, 'Province/Délégation': 184, 'Commune': 184, 'Etablissement hospitalier': 184, 'Catégorie': 184}
+
+MISSING VALUES PER COLUMN:
+{'Région': 0, 'Province/Délégation': 0, 'Commune': 0, 'Etablissement hospitalier': 0, 'Catégorie': 0}
+
+==========================================================================================
+FILE: repartition-des-hopitaux-par-region-et-province-2020.xlsx
+==========================================================================================
+Sheets: ['Hôpitaux']
+
+--- SHEET: Hôpitaux ---
+Rows: 165
+Columns: 9
+
+FIRST 15 ROWS (raw, without header interpretation):
+                      Liste nominative des établissements hospitaliers par catégorie 2020                                                                                                                               
+                                                                                                                                                                                                                        
+               Région                                                          Délégation   Nom de l'hôpital Catégorie Commune/ville d'implantation                                                                     
+ Béni Mellal-Khénifra                                                              Azilal Haut Atlas Central        HP                Azilal (Mun.)  Liste des abréviations                                             
+ Béni Mellal-Khénifra                                                              Azilal            Demnate       HPr               Demnate (Mun.)                      HP               Hôpital Provincial/Préfectoral
+ Béni Mellal-Khénifra                                                         Beni Mellal        Beni Mellal        HR           Béni Mellal (Mun.)                      HR                             Hôpital Régional
+ Béni Mellal-Khénifra                                                         Beni Mellal      Moulay Ismail       HPr           Kasba Tadla (Mun.)                     HIR                       Hospital Interrégional
+ Béni Mellal-Khénifra                                                         Beni Mellal        Beni Mellal       CRO                Ouled M'Barek                     HPr                         Hôpital de Proximité
+ Béni Mellal-Khénifra                                                      Fkih Ben Saleh    Fquih Ben Salah        HP       Fquih Ben Salah (Mun.)                      CJ                             Clinique du Jour
+ Béni Mellal-Khénifra                                                      Fkih Ben Saleh          Souk Sebt       HPr       Fquih Ben Salah (Mun.)                   HPsyP Hôpital Psychiatrique Provincial/préfectoral
+ Béni Mellal-Khénifra                                                            Khenifra           Khenifra        HP              Khenifra (Mun.)                     CRO                  Centre Régional d'Oncologie
+ Béni Mellal-Khénifra                                                            Khenifra             M'Rirt       HPr                M'Rirt (Mun.)                     CHD                         Centre d'HémoDialyse
+ Béni Mellal-Khénifra                                                           Khouribga         Mohamed VI       HPr                Bejaad (Mun.)                   HPsyR               Hôpital Psychiatrique Régional
+ Béni Mellal-Khénifra                                                           Khouribga          Hassan II        HP             Khouribga (Mun.)                     CPU           Centre Psychiatrique Universitaire
+ Béni Mellal-Khénifra                                                           Khouribga           Oued.Zem       HPr              Oued Zem (Mun.)                                                                     
+
+COLUMNS IF FIRST ROW IS HEADER:
+['Unnamed: 0', 'Unnamed: 1', 'Liste nominative des établissements hospitaliers par catégorie 2020', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8']
+
+NON-EMPTY VALUES PER COLUMN:
+{'Unnamed: 0': 0, 'Unnamed: 1': 163, 'Liste nominative des établissements hospitaliers par catégorie 2020': 163, 'Unnamed: 3': 163, 'Unnamed: 4': 163, 'Unnamed: 5': 163, 'Unnamed: 6': 0, 'Unnamed: 7': 11, 'Unnamed: 8': 10}
+
+MISSING VALUES PER COLUMN:
+{'Unnamed: 0': 164, 'Unnamed: 1': 1, 'Liste nominative des établissements hospitaliers par catégorie 2020': 1, 'Unnamed: 3': 1, 'Unnamed: 4': 1, 'Unnamed: 5': 1, 'Unnamed: 6': 164, 'Unnamed: 7': 153, 'Unnamed: 8': 154}
+
+==========================================================================================
+FILE: essp-2025.xlsx
+==========================================================================================
+Sheets: ['RESSP 2025']
+
+--- SHEET: RESSP 2025 ---
+Rows: 3253
+Columns: 9
+
+FIRST 15 ROWS (raw, without header interpretation):
+                                                                                                                                                                                                                                 
+                                                                                                                                                                                                                                 
+Répartition des Etablissements de soins de santé primaire par catégorie  2025                                                                       ABREVIATION                                                                  
+                                                                                                                                                           CSR-1                                    Centre de Santé Rural niveau1
+                                                                       Région Province/Délégation           Commune   Nom Etablissement Catégorie          CSR-2                                    Centre de Santé Rural niveau2
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)        Bir Anzarane     CSU-2          CSU-1                                   Centre de Santé Urbain niveau1
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)           Al Harchi     CSU-1          CSU-2                                   Centre de Santé Urbain niveau2
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)      Abdellah Hamou     CSU-1             DR                                                Dispensaire Rural
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)        Bir Anzarane      CRSR            LSP                                    Laboratoire de Santé Publique
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)        Bir Anzarane     CDTMR           CRSR                     Centre de Référence en Santé de Reproduction
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.) Laboratoire (Siaap)       LSP          CDTMR Centre de Diagnostic et de Traitement des Maladies Respiratoires
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)               Bades     CSU-1                                                                                
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)           Sidi Abid     CSU-1                                                                                
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)            Thanaoui     CSU-1                                                                                
+                                                    Tanger-Tetouan-Al Hoceima          Al Hoceima Al Hoceima (Mun.)          CALABONITA     CSU-1                                                                                
+
+COLUMNS IF FIRST ROW IS HEADER:
+['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8']
+
+NON-EMPTY VALUES PER COLUMN:
+{'Unnamed: 0': 3250, 'Unnamed: 1': 3249, 'Unnamed: 2': 3249, 'Unnamed: 3': 3249, 'Unnamed: 4': 3249, 'Unnamed: 5': 0, 'Unnamed: 6': 0, 'Unnamed: 7': 9, 'Unnamed: 8': 8}
+
+MISSING VALUES PER COLUMN:
+{'Unnamed: 0': 2, 'Unnamed: 1': 3, 'Unnamed: 2': 3, 'Unnamed: 3': 3, 'Unnamed: 4': 3, 'Unnamed: 5': 3252, 'Unnamed: 6': 3252, 'Unnamed: 7': 3243, 'Unnamed: 8': 3244}
+
+==========================================================================================
+FILE: liste-des-centres-de-sante-2011.xls
+==========================================================================================
+Sheets: ['Feuil1', 'Feuil2', 'Feuil3']
+
+--- SHEET: Feuil1 ---
+Rows: 2778
+Columns: 7
+
+FIRST 15 ROWS (raw, without header interpretation):
+                                                                    
+              Province Commune                    Nom Etab Categorie
+   Agadir Ida Ou Tanan  Agadir                  N.Talborjt       CSU
+   Agadir Ida Ou Tanan  Agadir                     Ihchach       CSU
+   Agadir Ida Ou Tanan  Agadir                   Bouargane       CSU
+   Agadir Ida Ou Tanan  Agadir                Q.Industriel       CSU
+   Agadir Ida Ou Tanan  Agadir                   Amsernate       CSU
+   Agadir Ida Ou Tanan  Agadir                     El Qods       CSU
+   Agadir Ida Ou Tanan  Agadir                     Essalam       CSU
+   Agadir Ida Ou Tanan  Agadir    C.Diagnostic Tuberculose     CDTMR
+   Agadir Ida Ou Tanan  Agadir         Centre De Reference      CRPF
+   Agadir Ida Ou Tanan  Agadir Laboratoire Epidemiologique      LEHM
+   Agadir Ida Ou Tanan  Agadir                  Bensergaou      CSUA
+   Agadir Ida Ou Tanan  Agadir                    Taddarte       CSU
+   Agadir Ida Ou Tanan  Agadir               Anza               CSUA
+
+COLUMNS IF FIRST ROW IS HEADER:
+['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6']
+
+NON-EMPTY VALUES PER COLUMN:
+{'Unnamed: 0': 0, 'Unnamed: 1': 0, 'Unnamed: 2': 0, 'Unnamed: 3': 2776, 'Unnamed: 4': 2775, 'Unnamed: 5': 2767, 'Unnamed: 6': 2767}
+
+MISSING VALUES PER COLUMN:
+{'Unnamed: 0': 2777, 'Unnamed: 1': 2777, 'Unnamed: 2': 2777, 'Unnamed: 3': 1, 'Unnamed: 4': 2, 'Unnamed: 5': 10, 'Unnamed: 6': 10}
+
+--- SHEET: Feuil2 ---
+Rows: 0
+Columns: 0
+
+FIRST 15 ROWS (raw, without header interpretation):
+Empty DataFrame
+Columns: []
+Index: []
+
+COLUMNS IF FIRST ROW IS HEADER:
+[]
+
+NON-EMPTY VALUES PER COLUMN:
+{}
+
+MISSING VALUES PER COLUMN:
+{}
+
+--- SHEET: Feuil3 ---
+Rows: 0
+Columns: 0
+
+FIRST 15 ROWS (raw, without header interpretation):
+Empty DataFrame
+Columns: []
+Index: []
+
+COLUMNS IF FIRST ROW IS HEADER:
+[]
+
+NON-EMPTY VALUES PER COLUMN:
+{}
+
+MISSING VALUES PER COLUMN:
+{}

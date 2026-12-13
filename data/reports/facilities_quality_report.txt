@@ -1,0 +1,40 @@
+URGENCENET.MA - RAPPORT DE PREPARATION DES REFERENTIELS
+=================================================================
+
+1. SOURCES 2025
+Nombre d'hôpitaux : 184
+Nombre d'établissements de soins primaires : 3248
+
+2. CATEGORIES DES HOPITAUX
+  CPU: 6
+  CRO: 5
+  HIR: 28
+  HP: 76
+  HPr: 45
+  HPsyP: 4
+  HPsyR: 2
+  HR: 18
+
+3. CATEGORIES DES ETABLISSEMENTS DE SOINS PRIMAIRES
+  CDTMR: 71
+  CRSR: 56
+  CSR-1: 894
+  CSR-2: 436
+  CSU-1: 693
+  CSU-2: 194
+  DR: 869
+  LSP: 35
+
+4. CONTROLE DES IDENTIFIANTS
+IDs hôpitaux uniques : 184
+IDs soins primaires uniques : 3248
+
+5. SOURCES HISTORIQUES (NON FUSIONNEES)
+Hôpitaux historiques 2020 : 162 lignes exploitables
+Centres de santé historiques 2011 : 2775 lignes exploitables
+
+6. LIMITES DES DONNEES
+- Les données de passages aux urgences ne proviennent pas de ces fichiers.
+- Les patients, visites, temps d'attente et transferts seront synthétiques.
+- Les coordonnées GPS, capacités et nombres de lits ne sont pas déduits.
+- Les sources 2020 et 2011 sont conservées pour comparaison historique.
