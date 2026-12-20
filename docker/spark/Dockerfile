@@ -11,8 +11,8 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 # Installer Miniforge
-RUN curl -fsSL --retry 5 --retry-delay 3 \
-    https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh \
+RUN curl -fL --connect-timeout 20 --retry 5 --retry-delay 5 \
+    https://github.com/conda-forge/miniforge/releases/download/26.9.4-2/Miniforge3-Linux-x86_64.sh \
     -o /tmp/miniforge.sh \
     && bash /tmp/miniforge.sh -b -p /opt/conda \
     && rm /tmp/miniforge.sh
@@ -36,8 +36,7 @@ RUN curl -fL --retry 5 --retry-delay 3 \
     -o /opt/spark/jars/aws-java-sdk-bundle-1.11.901.jar
 
 # Vérifier que la classe requise par S3A est présente
-RUN jar tf /opt/spark/jars/aws-java-sdk-bundle-1.11.901.jar \
-    | grep -q 'com/amazonaws/services/s3/model/SelectObjectContentRequest.class'
+RUN /opt/conda/bin/python -c "import sys, zipfile; z=zipfile.ZipFile('/opt/spark/jars/aws-java-sdk-bundle-1.11.901.jar'); sys.exit(0 if 'com/amazonaws/services/s3/model/SelectObjectContentRequest.class' in z.namelist() else 1)"
 
 # Permissions
 RUN chown -R 185:0 /opt/conda /opt/python311 \

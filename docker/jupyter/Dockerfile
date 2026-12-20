@@ -36,9 +36,7 @@ RUN rm -f ${PYSPARK_JARS_DIR}/aws-java-sdk-bundle-*.jar \
 RUN /opt/conda/bin/python -c "import urllib.request; urllib.request.urlretrieve('https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar', '${PYSPARK_JARS_DIR}/hadoop-aws-3.3.4.jar')" \
     && /opt/conda/bin/python -c "import urllib.request; urllib.request.urlretrieve('https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.11.901/aws-java-sdk-bundle-1.11.901.jar', '${PYSPARK_JARS_DIR}/aws-java-sdk-bundle-1.11.901.jar')"
 
-# Vérifier que la classe requise par S3A est présente
-RUN jar tf ${PYSPARK_JARS_DIR}/aws-java-sdk-bundle-1.11.901.jar \
-    | grep -q 'com/amazonaws/services/s3/model/SelectObjectContentRequest.class'
+RUN /opt/conda/bin/python -c "import sys, zipfile; z=zipfile.ZipFile('${PYSPARK_JARS_DIR}/aws-java-sdk-bundle-1.11.901.jar'); sys.exit(0 if 'com/amazonaws/services/s3/model/SelectObjectContentRequest.class' in z.namelist() else 1)"
 
 # Permissions
 RUN chown ${NB_UID}:${NB_GID} \
